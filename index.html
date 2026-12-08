@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOOK - Menü</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background-color: #0f1f1c;
+    color: #f2e9d8;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    min-height: 100vh;
+    padding: 24px 20px 40px;
+    line-height: 1.5;
+  }
+  .menu-wrapper {
+    max-width: 720px;
+    margin: 0 auto;
+    border: 1px solid rgba(212, 184, 122, 0.25);
+    padding: 28px 22px;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid rgba(212, 184, 122, 0.35);
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+  }
+  .logo {
+    line-height: 1;
+    display: flex;
+    align-items: center;
+  }
+  .logo img {
+    display: block;
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .menu-tag { text-align: right; }
+  .menu-tag .label {
+    font-size: 1.4rem;
+    letter-spacing: 0.5em;
+    color: #e07a5f;
+    font-weight: 700;
+  }
+  .menu-tag .sub {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    color: #b8a87a;
+    margin-top: 6px;
+    font-family: 'Arial', sans-serif;
+  }
+  .columns { display: flex; flex-direction: column; gap: 28px; }
+  @media (min-width: 640px) {
+    .columns { flex-direction: row; gap: 40px; }
+    .column { flex: 1; }
+  }
+  .column { min-width: 0; }
+  .section + .section { margin-top: 26px; }
+  .section h2 {
+    font-size: 1.35rem;
+    letter-spacing: 0.15em;
+    color: #d4b87a;
+    margin-bottom: 4px;
+  }
+  .section .size {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    color: #8a7d5c;
+    margin-bottom: 12px;
+    font-family: 'Arial', sans-serif;
+  }
+  ul { list-style: none; }
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(242, 233, 216, 0.08);
+    font-size: 0.95rem;
+  }
+  li .name { color: #e8dcc4; padding-right: 12px; }
+  li .price {
+    color: #f2e9d8;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .footer {
+    margin-top: 32px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(212, 184, 122, 0.25);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    color: #8a7d5c;
+    font-family: 'Arial', sans-serif;
+  }
+</style>
+</head>
+<body>
+  <div class="menu-wrapper">
+    <header class="header">
+      <div class="logo"><img src="IMG_2288.PNG" alt="LOOK"></div>
+      <div class="menu-tag">
+        <div class="label">MENÜ</div>
+        <div class="sub">BIRA • SHOT • KOKTEYL</div>
+      </div>
+    </header>
+
+    <div class="columns">
+      <div class="column">
+        <div class="section">
+          <h2>BİRALAR</h2>
+          <div class="size">50 CL</div>
+          <ul>
+            <li><span class="name">Efes Özel Seri</span><span class="price">250 TL</span></li>
+            <li><span class="name">Efes Malt</span><span class="price">250 TL</span></li>
+            <li><span class="name">Efes +1</span><span class="price">250 TL</span></li>
+            <li><span class="name">Bomonti</span><span class="price">250 TL</span></li>
+            <li><span class="name">Belfast</span><span class="price">250 TL</span></li>
+            <li><span class="name">Bud</span><span class="price">300 TL</span></li>
+            <li><span class="name">Beck's</span><span class="price">300 TL</span></li>
+            <li><span class="name">Amsterdam</span><span class="price">400 TL</span></li>
+          </ul>
+        </div>
+        <div class="section">
+          <h2>BİRALAR</h2>
+          <div class="size">33 CL</div>
+          <ul>
+            <li><span class="name">Heineken</span><span class="price">300 TL</span></li>
+            <li><span class="name">Corona</span><span class="price">300 TL</span></li>
+            <li><span class="name">Miller</span><span class="price">300 TL</span></li>
+          </ul>
+        </div>
+        <div class="section">
+          <h2>DUBLELER</h2>
+          <ul>
+            <li><span class="name">Viski</span><span class="price">600 TL</span></li>
+            <li><span class="name">Cin</span><span class="price">400 TL</span></li>
+            <li><span class="name">Votka</span><span class="price">400 TL</span></li>
+            <li><span class="name">Kadeh Şarap</span><span class="price">350 TL</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="section">
+          <h2>SHOTLAR</h2>
+          <ul>
+            <li><span class="name">Sandwich Shot</span><span class="price">200 TL</span></li>
+            <li><span class="name">Look Shot</span><span class="price">200 TL</span></li>
+            <li><span class="name">Cocomat Shot</span><span class="price">200 TL</span></li>
+            <li><span class="name">Sex on the Beach</span><span class="price">200 TL</span></li>
+            <li><span class="name">B-52 Shot</span><span class="price">300 TL</span></li>
+            <li><span class="name">Dragon Blood Shot</span><span class="price">250 TL</span></li>
+            <li><span class="name">Tekila Shot</span><span class="price">250 TL</span></li>
+            <li><span class="name">Jager Shot</span><span class="price">250 TL</span></li>
+          </ul>
+        </div>
+        <div class="section">
+          <h2>KOKTEYLLER</h2>
+          <ul>
+            <li><span class="name">Mojito</span><span class="price">600 TL</span></li>
+            <li><span class="name">Long Island Iced Tea</span><span class="price">650 TL</span></li>
+            <li><span class="name">Whisky Sour</span><span class="price">650 TL</span></li>
+            <li><span class="name">Cin Strike</span><span class="price">500 TL</span></li>
+            <li><span class="name">Cin Fizz</span><span class="price">500 TL</span></li>
+            <li><span class="name">Margarita</span><span class="price">600 TL</span></li>
+            <li><span class="name">Martini</span><span class="price">600 TL</span></li>
+            <li><span class="name">Kuzu Kulağı</span><span class="price">600 TL</span></li>
+            <li><span class="name">Lynchburg Lemonade</span><span class="price">600 TL</span></li>
+            <li><span class="name">Pina Colada</span><span class="price">600 TL</span></li>
+            <li><span class="name">White Russian</span><span class="price">600 TL</span></li>
+            <li><span class="name">Negroni</span><span class="price">650 TL</span></li>
+            <li><span class="name">Jack Safari</span><span class="price">650 TL</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>LOOK / PUB &amp; SHOT</span>
+      <span>01 / 02</span>
+    </footer>
+  </div>
+</body>
+</html>
